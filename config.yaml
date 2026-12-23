@@ -19,6 +19,7 @@ teams:
       - mohamedbasuony
       - abdallah-abdelnaby
       - Islam-Imad
+      - Ahmed0427
       - xermicus
   - name: solang-contributors
     maintainers:
@@ -29,6 +30,7 @@ teams:
       - mohamedbasuony
       - abdallah-abdelnaby
       - Islam-Imad
+      - Ahmed0427
       - tareknaser
       - xermicus
   - name: solang-triage
